@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 2ad9761c2bbfa7abf36bccb603644dd2
+      size: 621
+    outs:
+    - path: download/EpiFoodChemicalDatabase.csv
+      hash: md5
+      md5: 4fc55ae75eb6ee91fe59b3610562721e
+      size: 93775
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/EpiFoodChemicalDatabase.csv
+      hash: md5
+      md5: 4fc55ae75eb6ee91fe59b3610562721e
+      size: 93775
+    - path: stages/02_build.py
+      hash: md5
+      md5: 6978679417bb9eb4600dd6953dfdb494
+      size: 716
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 34b72d7436a3cc0dd2c90d1929d27a8c
+      size: 78511

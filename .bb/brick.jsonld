@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "epi-food-chemical-database",
+  "schema:description": "The Epi Food Chemical Database is an annotated compound database of food chemicals reported with epigenetic activity. It includes 646 food chemicals and information on their biological targets, including DNA methyltransferases (DNMTs), histone acetyltransferases (HATs), histone deacetylases (HDACs), histone methyltransferases (HMTs), and histone demethylases (HDMs). The dataset provides chemical identifiers (SMILES, InChI, InChIKey), food sources, and binary activity flags for various epigenetic targets. It is useful for toxicology, nutritional epigenetics, and drug discovery research.",
+  "schema:keywords": ["epigenetics", "food chemicals", "toxicology", "DNMT", "HDAC", "SIRT", "KDM", "nutrigenomics"],
+  "dcterms:license": "http://creativecommons.org/licenses/by/4.0/",
+  "schema:dateCreated": "2026-01-30",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}
