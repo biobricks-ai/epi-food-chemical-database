@@ -1,0 +1,43 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/epi-food-chemical-database",
+  "dcterms:title": "Epi Food Chemical Database",
+  "dcterms:description": "An annotated compound database of food chemicals reported with epigenetic activity (646 food chemicals), with chemical identifiers (SMILES, InChI, InChIKey), food sources, and binary activity flags for epigenetic targets (DNMTs, HATs, HDACs, HMTs, HDMs). Downloaded as EpiFoodChemicalDatabase.csv from the DIFACQUIM GitHub repository, which is the Supporting Information of the ACS Omega paper 'Food Chemicals and Epigenetic Targets: An Epi Food Chemical Database' (10.1021/acsomega.4c03321).",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "dcterms:creator": "Medina-Franco group (DIFACQUIM), UNAM",
+  "dcterms:publisher": "ACS Omega (American Chemical Society)",
+  "dcterms:identifier": "https://doi.org/10.1021/acsomega.4c03321",
+  "biobricks:licenseName": "CC BY 4.0",
+  "biobricks:licenseClass": "attribution",
+  "biobricks:merckCommercialUse": "permitted",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"https://github.com/DIFACQUIM/Epi_food_Chemical_Database/raw/main/EpiFoodChemicalDatabase.csv\"",
+      "confidence": "high"
+    },
+    {
+      "source": "https://github.com/DIFACQUIM/Epi_food_Chemical_Database",
+      "quote": "EpiFoodChemicalDatabase Supporting Information of Food Chemicals in Epigenetic Targets: Towards an Epi Food Chemical Database project.",
+      "confidence": "high"
+    },
+    {
+      "source": "https://api.crossref.org/works/10.1021/acsomega.4c03321 (license field)",
+      "quote": "https://creativecommons.org/licenses/by/4.0/  (article: 'Food Chemicals and Epigenetic Targets: An Epi Food Chemical Database', ACS Omega)",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by annotation agent (Claude/Opus). The GitHub repo DIFACQUIM/Epi_food_Chemical_Database has no standalone LICENSE file, but its README states it is the Supporting Information of the paper 'Food Chemicals and Epigenetic Targets: An Epi Food Chemical Database' published in ACS Omega (DOI 10.1021/acsomega.4c03321). Crossref reports that article's license as CC BY 4.0, so the SI dataset is CC BY 4.0 (attribution, commercial use permitted). This matches the brick.jsonld claim. Reviewer should confirm the GitHub-hosted CSV is covered by the article's CC BY license rather than a separate repo term.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://github.com/DIFACQUIM/Epi_food_Chemical_Database",
+      "dcterms:title": "Epi Food Chemical Database (Supporting Information of ACS Omega 10.1021/acsomega.4c03321)",
+      "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+      "dcterms:publisher": "DIFACQUIM / ACS Omega",
+      "dcat:downloadURL": "https://github.com/DIFACQUIM/Epi_food_Chemical_Database/raw/main/EpiFoodChemicalDatabase.csv"
+    }
+  ]
+}
